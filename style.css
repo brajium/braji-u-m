@@ -1,0 +1,80 @@
+
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+header{
+    background-color: pink;
+    width: 100%;
+}
+.navbar{
+    max-width: 1280px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin: 0 auto ;
+
+
+}
+.nav-left ,.nav-menu ,.nav-right{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+a{
+    text-decoration: none;
+    color: brown;
+}
+.nav-menu,.nav-right{
+    font-family: "Poppins", sans-serif;
+}
+.nav-menu{
+    list-style: none;
+}
+.nav-left .nav-menu li a{
+    padding: 8px 10px ;
+    font-size: 1rem;
+}
+.nav-left .nav-menu li a:hover{
+   text-decoration: underline;
+   text-underline-offset: 10px;
+   font-weight: 600;
+   transition:0.5s linear ;
+}
+.nav-right p{
+    font-size: 1rem;
+}
+.nav-right .btn{
+    background-color: brown;
+    color: aliceblue;
+    padding: 8px 22px;
+    border-radius: 30px;
+    border: 1px solid transparent;
+    cursor: pointer;
+    transition:0.5s linear ;
+}
+.nav-right .btn:hover{
+    background-color: transparent;
+    color: brown;
+   
+    border: 1px solid brown;
+    
+}
+
+
+
+
+
+
+
+
+
