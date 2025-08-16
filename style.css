@@ -11,7 +11,7 @@
     font-family: "Poppins", sans-serif;
 }
 header{
-    background-color: pink;
+   
     width: 100%;
 }
 .navbar{
@@ -70,11 +70,32 @@ a{
     
 }
 
+.home{
+ min-height: 100vh;
+ background-color: #fff8e1;
+}
 
+.home .home-content{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    padding-top: 70px;
+}
+.home-content{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+.home .home-content .home-para h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+    max-width: 70%;
+}
 
-
-
-
-
-
+.home .home-content .home-para p{
+        font-size: 1.1rem;
+    margin-bottom: 20px;
+    max-width: 70%;
+}
 
